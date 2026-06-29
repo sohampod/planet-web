@@ -1,0 +1,10 @@
+{
+  "name": "planet",
+  "version": "2.0.0",
+  "private": false,
+  "description": "PlaNet — IT-Infrastruktur & Netzwerktechnik",
+  "scripts": {
+    "dev": "npx serve . -p 3060",
+    "start": "npx serve . -p 3060"
+  }
+}
